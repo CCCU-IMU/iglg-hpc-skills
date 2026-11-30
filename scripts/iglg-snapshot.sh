@@ -1,0 +1,1 @@
+../skills/iglg-docs/scripts/iglg-snapshot.sh

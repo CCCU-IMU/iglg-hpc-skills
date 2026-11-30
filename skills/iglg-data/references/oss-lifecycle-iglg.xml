@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 对齐北京桶 <OSS_BUCKET> 当前启用规则（2026-11-27 核验）
+     警告: put-bucket-lifecycle 为覆盖式 API，应用前务必先 get-bucket-lifecycle 导出核对 -->
+<LifecycleConfiguration>
+  <Rule>
+    <ID>review-to-archive</ID>
+    <Prefix>review/</Prefix>
+    <Status>Enabled</Status>
+    <Transition>
+      <Days>90</Days>
+      <StorageClass>Archive</StorageClass>
+    </Transition>
+  </Rule>
+  <Rule>
+    <ID>cold-to-deep-cold-archive</ID>
+    <Prefix>cold/</Prefix>
+    <Status>Enabled</Status>
+    <Transition>
+      <Days>180</Days>
+      <StorageClass>DeepColdArchive</StorageClass>
+    </Transition>
+  </Rule>
+</LifecycleConfiguration>

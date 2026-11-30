@@ -1,0 +1,1 @@
+../skills/iglg-data/scripts/strip_nb.py
