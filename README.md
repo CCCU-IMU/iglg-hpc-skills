@@ -3,7 +3,7 @@
 面向课题组 E-HPC Slurm 集群（`IGLG`）的 Agent Skills 工具套件。  
 让本机上的 AI Agent（**Codex、Antigravity、Claude Code、DeepSeek Harness (`dsh`)、豆包**）通过 SSH 安全高效地操控远程服务器，**无需在服务器端安装任何 Agent**。
 
-> 设计参考了 [`BrainStOrmics/hnaicc_skills`](https://github.com/BrainStOrmics/hnaicc_skills) 的完整工作流闭环，去除旧版规范残留（如剥离 frontmatter、路径失效、12 份重复文档），并针对阿里云 **PowerSaving 弹性 Slurm + 5 TiB 共享 NAS + OSS 分层与深冷存储**深度重构。
+> 设计参考了 [`BrainStOrmics/hnaicc_skills`](https://github.com/BrainStOrmics/hnaicc_skills) 的完整工作流闭环，并针对阿里云 **PowerSaving 弹性 Slurm + 5 TiB 共享 NAS + OSS 分层与深冷存储**重构。
 
 ---
 
